@@ -1,6 +1,7 @@
 ---
 import Hero from "../components/Hero.astro";
 import PrologueModal from "../components/PrologueModal.astro";
+import "../styles/global-styles.css";
 ---
 
 <html lang="en">
@@ -11,7 +12,7 @@ import PrologueModal from "../components/PrologueModal.astro";
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <title>Children of the Falling Sky | Anosuke Kurosaki</title>
-    <link href="googleapis,com/" rel="stylesheet" />
+    <!-- <link href="googleapis.com/" rel="stylesheet" /> -->
   </head>
   <body>
     <Hero
@@ -24,16 +25,4 @@ import PrologueModal from "../components/PrologueModal.astro";
     <PrologueModal />
   </body>
 </html>
-<style>
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-  body {
-    background-color: #090a0f;
-    color: #f3f4f6;
-    font-family: "Inter", sans-serif;
-    line-height: 1.6;
-  }
-</style>
+<style></style>
